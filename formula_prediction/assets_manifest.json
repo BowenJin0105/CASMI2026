@@ -1,0 +1,20 @@
+{
+  "model": "MIST-CF NPLIB1/CANOPUS",
+  "repo_url": "https://github.com/samgoldman97/mist-cf",
+  "commit": "71c820b43825e0b0a58680a3690f29a7352290f4",
+  "source_archive": {
+    "url": "https://codeload.github.com/samgoldman97/mist-cf/zip/71c820b43825e0b0a58680a3690f29a7352290f4",
+    "sha256": "3b29f213f99a3ef0518367f843bebb6918974969b276120c55fbf6bee53ff381",
+    "license": "MIT"
+  },
+  "checkpoint": {
+    "url": "https://zenodo.org/records/8151490/files/mist_cf_best.ckpt?download=1",
+    "sha256": "b2345d0649bc48e2ff117a6a7e5708bc791a5e12598de02d6239d2f7c3290eb3",
+    "license": "CC BY 4.0 as listed by the Zenodo record",
+    "training_data": "Public NPLIB1/CANOPUS according to the project's quick-start documentation"
+  },
+  "allowed_modes": ["positive"],
+  "status": "smoke_tested",
+  "local_path": "assets/mist-cf",
+  "notes": "The physical enumerator replaces upstream SIRIUS decomposition. The archive with proprietary NIST-trained weights is outside this configuration. Kaggle eligibility has not been established."
+}
